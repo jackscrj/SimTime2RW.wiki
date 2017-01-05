@@ -5,6 +5,8 @@
 
 I hope you find this useful!
 
+![](https://github.com/jackscrj/SimTime2RW/blob/master/sim2rw.JPG)
+
 #Installation
 * To install Simply download the installation zip file from the [Installation Folder](https://github.com/jackscrj/SimTime2RW/tree/master/Installation). Both files 'SimTime2RealTime.exe' and 'SimTime2RealTime.exe.config' need to be in the same folder.  
 * You may create a shortcut to the SimTime2RealTime.exe for easy access.  
@@ -20,5 +22,5 @@ Hopefully, the application is fairly intuitive.
 * "Send Time to Sim" will use Microsoft Simconnect to connect to P3D/FSX and set the UTC time to the time set in the "Set Sim Time(UTC)" field.  
 * The bottom portion, is for "Event Times" you can set times based on the sim utc and it will convert them to rw times. This is useful if you are not flying in sync with real world time. It can also be useful to determine when events such as TOD given by your fmc will occur in real world time. 
 
-![](https://github.com/jackscrj/SimTime2RW/blob/master/sim2rw.JPG)
+
 
