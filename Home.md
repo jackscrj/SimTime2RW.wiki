@@ -6,7 +6,9 @@
 I hope you find this useful!
 
 #Installation
-To install Simply download the installation zip file from the [Installation Folder](https://github.com/jackscrj/SimTime2RW/tree/master/Installation). Both files 'SimTime2RealTime.exe' and 'SimTime2RealTime.exe.config' need to be in the same folder. You may create a shortcut to the SimTime2RealTime.exe for easy access. 
+To install Simply download the installation zip file from the [Installation Folder](https://github.com/jackscrj/SimTime2RW/tree/master/Installation). Both files 'SimTime2RealTime.exe' and 'SimTime2RealTime.exe.config' need to be in the same folder. 
+You may create a shortcut to the SimTime2RealTime.exe for easy access. 
+Please note, as I don't have the capacity to sign the code Windows SmartScreen will trigger on it, simply press more info and run anyway. Code is in the Repo, have a look for yourself. 
 
 #Usage
 Hopefully, the application is fairly intuitive. 
