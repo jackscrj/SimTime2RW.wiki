@@ -11,6 +11,7 @@ To install Simply download the installation zip file from the [Installation Fold
 #Usage
 Hopefully, the application is fairly intuitive. 
 * The app automatically gets the current local and UTC time. You can set the time "set sim time" manually to match the sim or press "Get Time from Sim". 
+* "Sim Local Time Offset" is used to set the local time zone in Sim. I.E. If you are flying into SF, you would set it to -8. 
 * "Get Time from Sim" will use Microsoft Simconnect to connect to P3d/FSX and get the current time. 
 * "Track RW Time" checkbox will sync the "Set Sim Time (UTC)" field to current UTC. It DOES NOT sync the time to FSX/P3D. 
 * "Send Time to Sim" will use Microsoft Simconnect to connect to P3D/FSX and set the UTC time to the time set in the "Set Sim Time(UTC)" field.  
