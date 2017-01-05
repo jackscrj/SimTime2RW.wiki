@@ -6,4 +6,4 @@
 ![](https://github.com/jackscrj/SimTime2RW/blob/master/sim2rw.JPG)
 
 #Installation# 
-To install Simply download the installation zip file from the [Installation Folder](https://github.com/jackscrj/SimTime2RW/tree/master/Installation)`. Both files 'SimTime2RealTime.exe' and 'SimTime2RealTime.exe.config' need to be in the same folder. You may create a shortcut to the SimTime2RealTime
+To install Simply download the installation zip file from the [Installation Folder](https://github.com/jackscrj/SimTime2RW/tree/master/Installation). Both files 'SimTime2RealTime.exe' and 'SimTime2RealTime.exe.config' need to be in the same folder. You may create a shortcut to the SimTime2RealTime
